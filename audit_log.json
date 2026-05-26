@@ -1,0 +1,677 @@
+[
+  {
+    "timestamp": "2026-05-26T20:59:36.721631",
+    "action_type": "ADD",
+    "item": "apple#pie",
+    "quantity": 10,
+    "status": "BLOCKED",
+    "message": "Blocked adding item: Name 'apple#pie' contains invalid characters or length.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:36.722663",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'banana': Quantity '-5' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:36.747653",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": "ten",
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'orange': Quantity 'ten' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:36.775322",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "Successfully added 10 of 'apple'. New quantity: 10.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:36.797407",
+    "action_type": "REMOVE",
+    "item": "apple",
+    "quantity": 15,
+    "status": "BLOCKED",
+    "message": "Blocked removing item 'apple': Insufficient stock. Requested 15, available 10.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.226811",
+    "action_type": "ADD",
+    "item": "apple#pie",
+    "quantity": 10,
+    "status": "BLOCKED",
+    "message": "Blocked adding item: Name 'apple#pie' contains invalid characters or length.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.227811",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'banana': Quantity '-5' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.252364",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": "ten",
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'orange': Quantity 'ten' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.277326",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "Successfully added 10 of 'apple'. New quantity: 10.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.304331",
+    "action_type": "REMOVE",
+    "item": "apple",
+    "quantity": 15,
+    "status": "BLOCKED",
+    "message": "Blocked removing item 'apple': Insufficient stock. Requested 15, available 10.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.357096",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file 'sim_inventory.json': Invalid quantity for item 'pear': -10",
+    "severity": "ERROR"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.380589",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "SUCCESS",
+    "message": "UNSAFE: Added invalid item 'banana' or quantity '-5' (SAFE_MODE is disabled).",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.406730",
+    "action_type": "REMOVE",
+    "item": "grape",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "UNSAFE: Removed 'grape', result state is negative or invalid (SAFE_MODE is disabled).",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.430973",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.457497",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T20:59:56.503437",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file 'sim_inventory.json': Invalid quantity for item 'pear': -10",
+    "severity": "ERROR"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.086289",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "File 'inventory.json' not found. Starting with empty inventory.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.087297",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "Successfully added 10 of 'apple'. New quantity: 10.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.112351",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": 20,
+    "status": "SUCCESS",
+    "message": "Successfully added 20 of 'banana'. New quantity: 20.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.137780",
+    "action_type": "REMOVE",
+    "item": "apple",
+    "quantity": 3,
+    "status": "SUCCESS",
+    "message": "Successfully removed 3 of 'apple'. New quantity: 7.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.162350",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": 2,
+    "status": "SUCCESS",
+    "message": "Successfully added 2 of 'orange'. New quantity: 2.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.186456",
+    "action_type": "REMOVE",
+    "item": "banana",
+    "quantity": 25,
+    "status": "BLOCKED",
+    "message": "Blocked removing item 'banana': Insufficient stock. Requested 25, available 20.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:00:01.211534",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.725812",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.727170",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "Successfully added 10 of 'apple'. New quantity: 17.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.755322",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": 20,
+    "status": "SUCCESS",
+    "message": "Successfully added 20 of 'banana'. New quantity: 40.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.773598",
+    "action_type": "REMOVE",
+    "item": "apple",
+    "quantity": 3,
+    "status": "SUCCESS",
+    "message": "Successfully removed 3 of 'apple'. New quantity: 14.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.790981",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": 2,
+    "status": "SUCCESS",
+    "message": "Successfully added 2 of 'orange'. New quantity: 4.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.816613",
+    "action_type": "REMOVE",
+    "item": "banana",
+    "quantity": 25,
+    "status": "SUCCESS",
+    "message": "Successfully removed 25 of 'banana'. New quantity: 15.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:14.836345",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.613534",
+    "action_type": "ADD",
+    "item": "apple#pie",
+    "quantity": 10,
+    "status": "BLOCKED",
+    "message": "Blocked adding item: Name 'apple#pie' contains invalid characters or length.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.614559",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'banana': Quantity '-5' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.637838",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": "ten",
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'orange': Quantity 'ten' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.660943",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "Successfully added 10 of 'apple'. New quantity: 10.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.684697",
+    "action_type": "REMOVE",
+    "item": "apple",
+    "quantity": 15,
+    "status": "BLOCKED",
+    "message": "Blocked removing item 'apple': Insufficient stock. Requested 15, available 10.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.709328",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file 'sim_inventory.json': Invalid quantity for item 'pear': -10",
+    "severity": "ERROR"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.732688",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "SUCCESS",
+    "message": "UNSAFE: Added invalid item 'banana' or quantity '-5' (SAFE_MODE is disabled).",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.757326",
+    "action_type": "REMOVE",
+    "item": "grape",
+    "quantity": 10,
+    "status": "SUCCESS",
+    "message": "UNSAFE: Removed 'grape', result state is negative or invalid (SAFE_MODE is disabled).",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.786227",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.813373",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:03:21.838702",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file 'sim_inventory.json': Invalid quantity for item 'pear': -10",
+    "severity": "ERROR"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.415385",
+    "action_type": "ADD",
+    "item": "apple#pie",
+    "quantity": 10,
+    "status": "BLOCKED",
+    "message": "Blocked adding item: Name 'apple#pie' contains invalid characters or length.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.417387",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'banana': Quantity '-5' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.437383",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": "ten",
+    "status": "BLOCKED",
+    "message": "Blocked adding item 'orange': Quantity 'ten' must be positive integer.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.485181",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file 'sim_inventory.json': Invalid quantity for item 'pear': -10",
+    "severity": "ERROR"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.512187",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "SUCCESS",
+    "message": "UNSAFE: Added invalid item 'banana' or quantity '-5' (SAFE_MODE OFF).",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:07:56.547677",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:08:01.987704",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:08:54.462496",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:06.574345",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 2,
+    "status": "SUCCESS",
+    "message": "Successfully added 2 of 'apple'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:06.577419",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:29.095893",
+    "action_type": "REMOVE",
+    "item": "banana",
+    "quantity": 5,
+    "status": "SUCCESS",
+    "message": "Successfully removed 5 of 'banana'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:29.099901",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:39.240638",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 4,
+    "status": "SUCCESS",
+    "message": "Successfully added 4 of 'apple'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:39.243643",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Successfully saved inventory to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:42.741275",
+    "action_type": "CORRUPT",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Intentionally injected invalid/corrupted records in memory.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:53.851173",
+    "action_type": "TOGGLE_SAFE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "SAFE_MODE toggled to OFF",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:09:55.271774",
+    "action_type": "TOGGLE_SAFE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "SAFE_MODE toggled to ON",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:10:01.656375",
+    "action_type": "VALIDATE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Manual integrity check completed: Invalid item name: 'corrupted_item#%'",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.735644",
+    "action_type": "ADD",
+    "item": "apple#pie",
+    "quantity": 10,
+    "status": "BLOCKED",
+    "message": "Blocked invalid item name format: 'apple#pie'",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.737660",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "BLOCKED",
+    "message": "Blocked invalid quantity type/range: '-5' for item 'banana'",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.768375",
+    "action_type": "ADD",
+    "item": "orange",
+    "quantity": "ten",
+    "status": "BLOCKED",
+    "message": "Blocked invalid quantity type/range: 'ten' for item 'orange'",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.801052",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Blocked loading corrupted file: Invalid quantity for item 'pear': -10",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.830376",
+    "action_type": "ADD",
+    "item": "banana",
+    "quantity": -5,
+    "status": "UNSAFE_DATA_DETECTED",
+    "message": "Unsafe data allowed into memory: 'banana' = -5",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:16.858904",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Loaded inventory from 'sim_inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:29.063817",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:30:44.124435",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:31:00.741602",
+    "action_type": "VALIDATE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Integrity check: Inventory validation successful.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:31:07.025864",
+    "action_type": "REPORT",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Generated health and validation report.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:31:08.565384",
+    "action_type": "INJECT",
+    "item": null,
+    "quantity": null,
+    "status": "BLOCKED",
+    "message": "Injection Blocked: SAFE_MODE is active. To demonstrate validation failures, disable SAFE_MODE first.",
+    "severity": "WARNING"
+  },
+  {
+    "timestamp": "2026-05-26T21:32:06.038666",
+    "action_type": "LOAD",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Loaded inventory from 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:32:21.238942",
+    "action_type": "ADD",
+    "item": "apple",
+    "quantity": 3,
+    "status": "SUCCESS",
+    "message": "Added 3 of 'apple'",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:32:21.244177",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Saved inventory state to 'inventory.json'.",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:32:40.461887",
+    "action_type": "ADD",
+    "item": "grape",
+    "quantity": 9,
+    "status": "SUCCESS",
+    "message": "Added 9 of 'grape'",
+    "severity": "INFO"
+  },
+  {
+    "timestamp": "2026-05-26T21:32:40.466535",
+    "action_type": "SAVE",
+    "item": null,
+    "quantity": null,
+    "status": "SUCCESS",
+    "message": "Saved inventory state to 'inventory.json'.",
+    "severity": "INFO"
+  }
+]
