@@ -1,4 +1,4 @@
-Static Code Analysis – Secure Self-Auditing Inventory System
+# Inventory Integrity Lab
 
 ## Lab Objective
 
